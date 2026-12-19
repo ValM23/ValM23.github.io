@@ -30,10 +30,19 @@ function Hero() {
         <Terminal title="roxy@security:~" wide>
           <p className="rv-prompt">cat /etc/profession</p>
           <h1 className={styles.heroName}>Matthew Valdez (Roxy)</h1>
+          <p className={styles.heroTarget}>
+            Open to SOC analyst, detection engineering and MDR analyst roles.
+            Remote preferred.
+          </p>
           <p className={styles.heroTagline}>
             Security operations experience. Offensive security research.
             Python tooling and infrastructure.
           </p>
+          <ul className={styles.heroFacts}>
+            <li>8 years in 24/7 operations: SCADA/OT, IT and satellite comms</li>
+            <li>Alert triage in Splunk and Taegis XDR, roughly 100–500 tickets and alerts per shift</li>
+            <li>CompTIA Security+, active through Nov 2027</li>
+          </ul>
           <p className={styles.heroBody}>
             Experience supporting SCADA/OT and IT operations at Kinder Morgan
             and satellite communications at TrustComm. Now building security
@@ -42,8 +51,6 @@ function Hero() {
             scope, and limitations of my selected projects below.
           </p>
           <div className={styles.heroLinks}>
-            <a href="#projects" className="button button--primary">Explore projects</a>
-            <a href="/writeups" className="button button--secondary">Read writeups</a>
             <a href="mailto:matt.valdez@pm.me" className="button button--primary">
               Email
             </a>
@@ -54,13 +61,8 @@ function Hero() {
               rel="noopener noreferrer">
               LinkedIn
             </a>
-            <a
-              href="https://github.com/valm23"
-              className="button button--secondary"
-              target="_blank"
-              rel="noopener noreferrer">
-              GitHub
-            </a>
+            <a href="#projects" className="button button--secondary">Projects</a>
+            <a href="/writeups" className="button button--secondary">Writeups</a>
             <span className={styles.heroLocation}>📍 Houston, TX</span>
           </div>
         </Terminal>
@@ -175,12 +177,12 @@ export default function Home(): React.JSX.Element {
   return (
     <Layout
       title="Home"
-      description="Matthew Valdez (Roxy): security operations, offensive security research, Python OSINT tooling, and infrastructure. ASU Economics expected May 2028.">
+      description="Matthew Valdez (Roxy): 8 years in 24/7 security and network operations (SCADA/OT, IT, satellite), Splunk and Taegis XDR triage, Python OSINT tooling. Open to SOC analyst and detection engineering roles.">
       <Hero />
       <main className="container">
         <div className={styles.grid}>
-          <Projects />
           <Experience />
+          <Projects />
           <Skills />
           <Certs />
         </div>
