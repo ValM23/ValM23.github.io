@@ -4,7 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Roxy Valdez',
-  tagline: 'Offensive Security Researcher',
+  tagline: 'Security operations and security research',
   favicon: 'img/favicon.ico',
 
   url: 'https://valm23.github.io',

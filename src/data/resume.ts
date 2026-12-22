@@ -14,13 +14,13 @@ export const EXPERIENCE = [
     ],
   },
   {
-    title: 'Network Operations Technician I',
+    title: 'Network Control Technician',
     org: 'Kinder Morgan Energy Partners',
     date: 'Aug 2018 – Sept 2025 · Houston, TX',
     bullets: [
+      'Triaged security and network alerts using Splunk and Taegis XDR, roughly 100–500 tickets and alerts per shift, correlating telemetry and escalating findings to security and engineering teams.',
       'Monitored 200+ endpoints across nationwide SCADA/OT/IT infrastructure using Splunk and Taegis XDR to maintain uptime and operational continuity.',
       'Managed network outage response, coordinating with MSPs, ISPs, and field teams to restore service across critical energy infrastructure under time-critical pressure.',
-      'Triaged security and network alerts using Splunk and Taegis XDR, correlating telemetry and escalating findings to security and engineering teams.',
       'Documented incident timelines, root cause analyses, and resolution procedures for operational and leadership review.',
       'Operated in a 24/7 critical infrastructure environment requiring continuous situational awareness and cross-functional coordination.',
     ],
@@ -39,31 +39,32 @@ export const EXPERIENCE = [
 
 export const SKILLS = [
   {
+    label: 'Defensive',
+    tags: [
+      {name: 'Incident Triage', accent: true},
+      {name: 'Threat Detection', accent: true},
+      {name: 'Alert Enrichment'},
+      {name: 'Log Analysis', accent: true},
+      {name: 'Malware Analysis'},
+    ],
+  },
+  {
     label: 'Offensive',
     tags: [
-      {name: 'Pentesting', accent: true},
-      {name: 'OSINT', accent: true},
-      {name: 'Web Exploitation', accent: true},
+      {name: 'Pentesting'},
+      {name: 'OSINT'},
+      {name: 'Web Exploitation'},
       {name: 'Vuln Discovery'},
       {name: 'CTF Workflow'},
       {name: 'Reverse Engineering'},
     ],
   },
   {
-    label: 'Defensive',
-    tags: [
-      {name: 'Incident Triage'},
-      {name: 'Threat Detection'},
-      {name: 'Alert Enrichment'},
-      {name: 'Log Analysis'},
-      {name: 'Malware Analysis'},
-    ],
-  },
-  {
     label: 'Arsenal',
     tags: [
-      {name: 'Taegis XDR'},
       {name: 'Splunk'},
+      {name: 'Taegis XDR'},
+      {name: 'SolarWinds'},
       {name: 'Wireshark'},
       {name: 'Burp Suite'},
       {name: 'Nmap'},
