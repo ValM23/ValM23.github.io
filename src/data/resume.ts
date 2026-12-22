@@ -14,7 +14,7 @@ export const EXPERIENCE = [
     ],
   },
   {
-    title: 'Network Operations Technician I',
+    title: 'Network Control Technician',
     org: 'Kinder Morgan Energy Partners',
     date: 'Aug 2018 – Sept 2025 · Houston, TX',
     bullets: [
